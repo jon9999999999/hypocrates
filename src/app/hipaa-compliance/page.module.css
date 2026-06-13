@@ -1,0 +1,113 @@
+.page {
+  padding-bottom: 8rem;
+  font-family: var(--font-montserrat), 'Google Sans', sans-serif;
+}
+
+.hero {
+  position: relative;
+  padding: 8rem 0 5rem;
+  background: linear-gradient(180deg, rgba(7, 169, 150, 0.05) 0%, rgba(231, 242, 241, 0) 100%);
+  text-align: center;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.heroContent {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.heroBadge {
+  display: inline-block;
+  padding: 0.5rem 1.25rem;
+  background-color: rgba(7, 169, 150, 0.1);
+  color: var(--primary-accent);
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.title {
+  font-family: 'Safira March', serif;
+  font-size: 3.5rem;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, rgba(7, 169, 150, 0.95) 0%, rgba(3, 104, 92, 0.95) 50%, rgba(27, 242, 219, 0.95) 100%);
+  background-size: 300% 300%;
+  animation: ctaGradientShift 14s ease infinite alternate;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+  padding-bottom: 0.1em;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: var(--secondary-text);
+  line-height: 1.6;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 2.5rem;
+  margin-top: 4rem;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 24px;
+  padding: 3rem;
+  box-shadow:
+    0 10px 30px rgba(4, 7, 7, 0.02),
+    inset 0 2px 4px rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.cardTitle {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: var(--primary-dark-text);
+}
+
+.cardDesc {
+  color: var(--secondary-text);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+@keyframes ctaGradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}

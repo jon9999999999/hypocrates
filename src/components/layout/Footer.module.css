@@ -1,0 +1,186 @@
+.footer {
+  background-color: #ffffff;
+  color: var(--primary-dark-text);
+  padding-top: 6rem;
+  border-top: 1px solid rgba(7, 169, 150, 0.12);
+}
+
+.container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.footer .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+
+.brandFullWidth {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.logo {
+  font-family: "Safira March", serif;
+  font-size: clamp(3.5rem, 13vw, 13vw);
+  font-weight: 700;
+  line-height: 0.8;
+  letter-spacing: -0.04em;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.logo span {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--primary-accent) 0%, #1bf2db 50%, var(--primary-accent) 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.description {
+  color: var(--primary-accent);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+  opacity: 0.85;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.description:hover {
+  opacity: 1;
+  color: #058b7b;
+  transform: translateY(-2px);
+  letter-spacing: 0.02em;
+}
+
+.bottomSection {
+  width: 100%;
+}
+
+.linksGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3rem;
+  width: 100%;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .linksGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .linksGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.colTitle {
+  font-family: var(--font-montserrat), sans-serif;
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: var(--primary-dark-text);
+}
+
+.link {
+  color: var(--secondary-text);
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.link:hover {
+  color: var(--primary-accent);
+}
+
+.bottomBar {
+  margin-top: 5rem;
+  padding: 2rem 0;
+  border-top: 1px solid rgba(4, 7, 7, 0.06);
+  width: 100%;
+}
+
+.bottomBar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+@media (max-width: 580px) {
+  .bottomBar .container {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+.bottomBar p {
+  color: var(--secondary-text);
+  font-size: 0.85rem;
+}
+
+.disclaimerBox {
+  width: 100%;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(4, 7, 7, 0.05);
+  margin-bottom: 0.5rem;
+}
+
+.disclaimerText {
+  color: var(--secondary-text);
+  font-size: 0.8rem !important;
+  line-height: 1.6;
+  text-align: center;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.socials {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(7, 169, 150, 0.06);
+  border: 1px solid rgba(7, 169, 150, 0.15);
+  color: var(--primary-accent);
+  transition: all 0.3s ease;
+}
+
+.socialLink:hover {
+  background: rgba(7, 169, 150, 0.15);
+  border-color: rgba(7, 169, 150, 0.35);
+  color: #068e7e;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(7, 169, 150, 0.12);
+}
+
+.socialIcon {
+  width: 18px;
+  height: 18px;
+}

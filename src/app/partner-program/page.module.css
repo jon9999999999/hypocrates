@@ -1,0 +1,186 @@
+.page {
+  padding-bottom: 8rem;
+  font-family: var(--font-montserrat), 'Google Sans', sans-serif;
+}
+
+.hero {
+  position: relative;
+  padding: 8rem 0 5rem;
+  background: linear-gradient(180deg, rgba(7, 169, 150, 0.05) 0%, rgba(231, 242, 241, 0) 100%);
+  text-align: center;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.heroContent {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.heroBadge {
+  display: inline-block;
+  padding: 0.5rem 1.25rem;
+  background-color: rgba(7, 169, 150, 0.1);
+  color: var(--primary-accent);
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.title {
+  font-family: 'Safira March', serif;
+  font-size: 3.5rem;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, rgba(7, 169, 150, 0.95) 0%, rgba(3, 104, 92, 0.95) 50%, rgba(27, 242, 219, 0.95) 100%);
+  background-size: 300% 300%;
+  animation: ctaGradientShift 14s ease infinite alternate;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+  padding-bottom: 0.1em;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: var(--secondary-text);
+  line-height: 1.6;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 2.5rem;
+  margin-top: 4rem;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-radius: 24px;
+  padding: 2.5rem;
+  box-shadow:
+    12px 12px 36px rgba(4, 7, 7, 0.03),
+    -12px -12px 36px rgba(255, 255, 255, 0.6),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.9),
+    inset -2px -2px 4px rgba(4, 7, 7, 0.02);
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.55);
+  border-color: rgba(255, 255, 255, 0.95);
+  box-shadow:
+    16px 16px 45px rgba(4, 7, 7, 0.06),
+    -16px -16px 45px rgba(255, 255, 255, 0.85),
+    inset 3px 3px 6px rgba(255, 255, 255, 0.95),
+    inset -3px -3px 6px rgba(4, 7, 7, 0.03);
+}
+
+.cardTitle {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: var(--primary-dark-text);
+}
+
+.cardDesc {
+  color: var(--secondary-text);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  flex-grow: 1;
+}
+
+.benefitBox {
+  background: rgba(7, 169, 150, 0.05);
+  border: 1px solid rgba(7, 169, 150, 0.12);
+  border-radius: 16px;
+  padding: 1.25rem;
+}
+
+.benefitBox strong {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--primary-dark-text);
+  margin-bottom: 0.5rem;
+}
+
+.benefitBox p {
+  color: var(--secondary-text);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.ctaSection {
+  margin-top: 6rem;
+  text-align: center;
+}
+
+.ctaCard {
+  max-width: 700px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, rgba(7, 169, 150, 0.82) 0%, rgba(3, 104, 92, 0.82) 50%, rgba(27, 242, 219, 0.82) 100%);
+  background-size: 300% 300%;
+  animation: ctaGradientShift 14s ease infinite alternate;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-radius: 24px;
+  padding: 4rem 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 20px 40px rgba(7, 169, 150, 0.1);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.ctaCard h2 {
+  font-family: 'Safira March', serif;
+  font-size: 2.25rem;
+  color: #ffffff;
+}
+
+.ctaCard p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+@keyframes ctaGradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}

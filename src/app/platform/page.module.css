@@ -1,0 +1,232 @@
+.page {
+  padding-bottom: 8rem;
+  font-family: var(--font-montserrat), 'Google Sans', sans-serif;
+}
+
+.hero {
+  position: relative;
+  padding: 8rem 0 5rem;
+  background: linear-gradient(180deg, rgba(7, 169, 150, 0.05) 0%, rgba(231, 242, 241, 0) 100%);
+  text-align: center;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.heroContent {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.heroBadge {
+  display: inline-block;
+  padding: 0.5rem 1.25rem;
+  background-color: rgba(7, 169, 150, 0.1);
+  color: var(--primary-accent);
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.title {
+  font-family: 'Safira March', serif;
+  font-size: 3.5rem;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, rgba(7, 169, 150, 0.95) 0%, rgba(3, 104, 92, 0.95) 50%, rgba(27, 242, 219, 0.95) 100%);
+  background-size: 300% 300%;
+  animation: ctaGradientShift 14s ease infinite alternate;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+  padding-bottom: 0.1em;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: var(--secondary-text);
+  line-height: 1.6;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 3rem;
+  margin-top: 4rem;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.engineCard {
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-radius: 24px;
+  padding: 3rem;
+  box-shadow: 
+    12px 12px 36px rgba(4, 7, 7, 0.03),
+    -12px -12px 36px rgba(255, 255, 255, 0.6),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.9),
+    inset -2px -2px 4px rgba(4, 7, 7, 0.02);
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  position: relative;
+  overflow: hidden;
+}
+
+.engineCard:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.55);
+  border-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 
+    16px 16px 45px rgba(4, 7, 7, 0.06),
+    -16px -16px 45px rgba(255, 255, 255, 0.85),
+    inset 3px 3px 6px rgba(255, 255, 255, 0.95),
+    inset -3px -3px 6px rgba(4, 7, 7, 0.03);
+}
+
+.engineTitle {
+  font-family: var(--font-montserrat), 'Google Sans', sans-serif;
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  color: var(--primary-dark-text);
+}
+
+.engineDesc {
+  color: var(--secondary-text);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  flex-grow: 1;
+}
+
+.featureList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--primary-dark-text);
+  font-weight: 500;
+}
+
+.bullet {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background-color: rgba(7, 169, 150, 0.1);
+  color: var(--primary-accent);
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.ctaSection {
+  margin-top: 6rem;
+  text-align: center;
+  padding: 5rem 3rem;
+  background: linear-gradient(135deg, rgba(7, 169, 150, 0.82) 0%, rgba(3, 104, 92, 0.82) 50%, rgba(27, 242, 219, 0.82) 100%);
+  background-size: 300% 300%;
+  animation: ctaGradientShift 14s ease infinite alternate;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  box-shadow:
+    0 30px 60px rgba(7, 169, 150, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ctaSection:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow:
+    0 45px 90px rgba(7, 169, 150, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.ctaSection h2 {
+  font-family: 'Safira March', serif;
+  color: #fff;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.ctaSection p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1.15rem;
+  max-width: 600px;
+  margin: 0 auto 2.5rem;
+}
+
+.ctaActions {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.glassButtonPrimary {
+  background: rgba(255, 255, 255, 0.8) !important;
+  color: var(--primary-dark-text) !important;
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05) !important;
+  transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+.glassButtonPrimary:hover {
+  background: rgba(255, 255, 255, 1) !important;
+  transform: translateY(-4px) scale(1.06) !important;
+  box-shadow:
+    0 16px 36px rgba(7, 169, 150, 0.3),
+    inset 0 2px 4px rgba(255, 255, 255, 0.5) !important;
+}
+
+.glassButtonSecondary {
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+.glassButtonSecondary:hover {
+  background: rgba(255, 255, 255, 0.28) !important;
+  border-color: rgba(255, 255, 255, 0.65) !important;
+  transform: translateY(-4px) scale(1.06) !important;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.15) !important;
+}

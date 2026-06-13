@@ -1,0 +1,509 @@
+.container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* HERO SECTION */
+.hero {
+  position: relative;
+  padding: 8rem 0 6rem;
+  text-align: center;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--background) 0%, rgba(255, 255, 255, 0.5) 100%);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 10;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.heroTitle {
+  font-size: 4.5rem;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  color: var(--primary-dark-text);
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--primary-dark-text) 30%, var(--primary-accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+  padding-bottom: 0.1em;
+}
+
+.heroSubtitle {
+  font-size: 1.25rem;
+  color: #000000;
+  margin-bottom: 2.5rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.heroActions {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.heroBackground {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background-image: radial-gradient(circle at 50% 30%, rgba(7, 169, 150, 0.08) 0%, transparent 60%);
+}
+
+/* COMMON SECTIONS */
+.section {
+  padding: 6rem 3rem;
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  max-width: 1320px;
+  margin: 4rem auto;
+  box-shadow: 0 20px 40px rgba(4, 7, 7, 0.02);
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+/* CLINIC TYPES */
+.clinicGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.clinicCard {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: rgba(255, 255, 255, 0.45) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.65) !important;
+  border-radius: var(--radius);
+  box-shadow:
+    0 15px 35px rgba(4, 7, 7, 0.02),
+    inset 0 2px 4px rgba(255, 255, 255, 0.8),
+    0 0 0 1px rgba(255, 255, 255, 0.1) !important;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.clinicCard:hover {
+  transform: translateY(-8px) scale(1.02) !important;
+  background: rgba(255, 255, 255, 0.6) !important;
+  border-color: rgba(255, 255, 255, 1) !important;
+  box-shadow:
+    0 25px 45px rgba(4, 7, 7, 0.08),
+    inset 0 2px 4px rgba(255, 255, 255, 0.9),
+    0 0 0 1px rgba(255, 255, 255, 0.2) !important;
+}
+
+.clinicIcon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  color: var(--primary-accent);
+  min-height: 64px;
+}
+
+.clinicTitle {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+/* PILLARS */
+.pillarsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+}
+
+@media (max-width: 900px) {
+  .pillarsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pillarCard {
+  text-align: left;
+  background: rgba(255, 255, 255, 0.75) !important;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.8) !important;
+  border-radius: 24px !important;
+  padding: 3rem 2.25rem !important;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  box-shadow:
+    0 15px 35px rgba(3, 104, 92, 0.12),
+    inset 0 2px 4px rgba(255, 255, 255, 0.9),
+    0 0 0 1px rgba(255, 255, 255, 0.5) !important;
+  color: var(--secondary-text);
+}
+
+.pillarCard:hover {
+  transform: translateY(-8px) scale(1.02) !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  border-color: rgba(255, 255, 255, 1) !important;
+  box-shadow:
+    0 25px 45px rgba(4, 7, 7, 0.12),
+    inset 0 2px 4px rgba(255, 255, 255, 0.95),
+    0 0 0 1px rgba(255, 255, 255, 0.3) !important;
+}
+
+.pillarTitle {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--primary-dark-text);
+}
+
+.pillarCard p {
+  color: var(--secondary-text);
+}
+
+/* BLUE SECTION FOR WHAT HYPOCRATES DOES */
+.blueSection {
+  padding: 6rem 3rem;
+  background: linear-gradient(135deg, rgba(7, 169, 150, 0.82) 0%, rgba(3, 104, 92, 0.82) 50%, rgba(27, 242, 219, 0.82) 100%);
+  background-size: 300% 300%;
+  animation: ctaGradientShift 14s ease infinite alternate;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  max-width: 1320px;
+  margin: 4rem auto;
+  box-shadow:
+    0 30px 60px rgba(7, 169, 150, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.blueSectionTitle {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #ffffff;
+}
+
+/* AI SYSTEM */
+.aiSection {
+  padding: 6rem 3rem;
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  max-width: 1320px;
+  margin: 4rem auto;
+  box-shadow: 0 20px 40px rgba(4, 7, 7, 0.02);
+}
+
+.aiGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+@media (max-width: 900px) {
+  .aiGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.aiWidget {
+  background: var(--background);
+  border-radius: var(--radius);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid var(--primary-accent);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.3s ease;
+}
+
+.aiWidget:hover {
+  transform: translateX(10px);
+}
+
+.aiWidgetTitle {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--primary-dark-text);
+}
+
+/* FINAL CTA */
+.finalCta {
+  padding: 6rem 3rem;
+  background: linear-gradient(135deg, rgba(7, 169, 150, 0.82) 0%, rgba(3, 104, 92, 0.82) 50%, rgba(27, 242, 219, 0.82) 100%);
+  background-size: 300% 300%;
+  animation: ctaGradientShift 14s ease infinite alternate;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  max-width: 1320px;
+  margin: 4rem auto;
+  box-shadow:
+    0 30px 60px rgba(7, 169, 150, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  color: #fff;
+  text-align: center;
+  transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.finalCta:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow:
+    0 45px 90px rgba(7, 169, 150, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+@keyframes ctaGradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.finalCtaTitle {
+  color: #fff;
+  font-size: 3.5rem;
+  margin-bottom: 2.5rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.glassButtonPrimary {
+  background: rgba(255, 255, 255, 0.8) !important;
+  color: var(--primary-dark-text) !important;
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05) !important;
+  transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+.glassButtonPrimary:hover {
+  background: rgba(255, 255, 255, 1) !important;
+  transform: translateY(-4px) scale(1.06) !important;
+  box-shadow:
+    0 16px 36px rgba(7, 169, 150, 0.3),
+    inset 0 2px 4px rgba(255, 255, 255, 0.5) !important;
+}
+
+.glassButtonSecondary {
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+.glassButtonSecondary:hover {
+  background: rgba(255, 255, 255, 0.28) !important;
+  border-color: rgba(255, 255, 255, 0.65) !important;
+  transform: translateY(-4px) scale(1.06) !important;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* ══════════════════════════════════════
+   RESPONSIVE — Tablet (≤ 900px)
+══════════════════════════════════════ */
+@media (max-width: 900px) {
+  .container {
+    padding: 0 1.5rem;
+  }
+
+  .hero {
+    padding: 5rem 0 4rem;
+  }
+
+  .heroTitle {
+    font-size: 3rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1.1rem;
+  }
+
+  .section {
+    padding: 4rem 2rem;
+    margin: 2.5rem 1rem;
+    border-radius: 24px;
+  }
+
+  .blueSection {
+    padding: 4rem 2rem;
+    margin: 2.5rem 1rem;
+    border-radius: 24px;
+  }
+
+  .aiSection {
+    padding: 4rem 2rem;
+    margin: 2.5rem 1rem;
+    border-radius: 24px;
+  }
+
+  .finalCta {
+    padding: 4rem 2rem;
+    margin: 2.5rem 1rem;
+    border-radius: 24px;
+  }
+
+  .finalCtaTitle {
+    font-size: 2.5rem;
+  }
+
+  .sectionTitle {
+    font-size: 2rem;
+  }
+
+  .blueSectionTitle {
+    font-size: 2rem;
+  }
+
+  .pillarsGrid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .clinicGrid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+/* ══════════════════════════════════════
+   RESPONSIVE — Mobile (≤ 600px)
+══════════════════════════════════════ */
+@media (max-width: 600px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .hero {
+    padding: 3.5rem 0 3rem;
+  }
+
+  .heroTitle {
+    font-size: 2.2rem;
+    letter-spacing: -0.01em;
+  }
+
+  .heroSubtitle {
+    font-size: 1rem;
+    padding: 0 0.5rem;
+  }
+
+  .heroActions {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.85rem;
+  }
+
+  .section {
+    padding: 3rem 1.25rem;
+    margin: 1.5rem 0.75rem;
+    border-radius: 20px;
+  }
+
+  .blueSection {
+    padding: 3rem 1.25rem;
+    margin: 1.5rem 0.75rem;
+    border-radius: 20px;
+  }
+
+  .aiSection {
+    padding: 3rem 1.25rem;
+    margin: 1.5rem 0.75rem;
+    border-radius: 20px;
+  }
+
+  .finalCta {
+    padding: 3rem 1.25rem;
+    margin: 1.5rem 0.75rem;
+    border-radius: 20px;
+  }
+
+  .finalCtaTitle {
+    font-size: 1.85rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .sectionTitle {
+    font-size: 1.65rem;
+    margin-bottom: 2rem;
+  }
+
+  .blueSectionTitle {
+    font-size: 1.65rem;
+    margin-bottom: 2rem;
+  }
+
+  .clinicGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.85rem;
+  }
+
+  .clinicCard {
+    padding: 1.75rem 1rem;
+  }
+
+  .aiGrid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+/* ══════════════════════════════════════
+   RESPONSIVE — Small phones (≤ 380px)
+══════════════════════════════════════ */
+@media (max-width: 380px) {
+  .heroTitle {
+    font-size: 1.85rem;
+  }
+
+  .clinicGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .finalCtaTitle {
+    font-size: 1.6rem;
+  }
+}

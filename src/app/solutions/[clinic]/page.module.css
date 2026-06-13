@@ -1,0 +1,302 @@
+.container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.hero {
+  position: relative;
+  padding: 8rem 0 5rem;
+  background: linear-gradient(180deg, rgba(7, 169, 150, 0.05) 0%, rgba(231, 242, 241, 0) 100%);
+  text-align: center;
+  overflow: hidden;
+}
+
+.title {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  font-family: "Safira March", serif;
+  font-weight: 700;
+  color: var(--primary-dark-text);
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  max-width: 700px;
+  margin: 0 auto 2.5rem;
+  color: var(--secondary-text);
+}
+
+.actions {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.benefitsSection {
+  padding: 6rem 3rem;
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  max-width: 1320px;
+  margin: 4rem auto;
+  box-shadow: 0 20px 40px rgba(4, 7, 7, 0.02);
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: var(--primary-dark-text);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2.5rem 2rem;
+  background: rgba(255, 255, 255, 0.35) !important;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.7) !important;
+  border-radius: var(--radius);
+  box-shadow:
+    12px 12px 36px rgba(4, 7, 7, 0.03),
+    -12px -12px 36px rgba(255, 255, 255, 0.6),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.9),
+    inset -2px -2px 4px rgba(4, 7, 7, 0.02) !important;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02) !important;
+  background: rgba(255, 255, 255, 0.55) !important;
+  border-color: rgba(255, 255, 255, 0.95) !important;
+  box-shadow:
+    16px 16px 45px rgba(7, 169, 150, 0.06),
+    -16px -16px 45px rgba(255, 255, 255, 0.85),
+    inset 3px 3px 6px rgba(255, 255, 255, 0.95),
+    inset -3px -3px 6px rgba(4, 7, 7, 0.03) !important;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  color: var(--primary-dark-text);
+}
+
+.checkIcon {
+  color: #fff;
+  background-color: var(--primary-accent);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(7, 169, 150, 0.3);
+}
+
+/* ===== COMING SOON SECTION ===== */
+.comingSoonSection {
+  padding: 4rem 0 8rem;
+}
+
+.comingSoonCard {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(32px);
+  -webkit-backdrop-filter: blur(32px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 32px;
+  padding: 6rem 4rem;
+  text-align: center;
+  box-shadow:
+    12px 12px 40px rgba(4, 7, 7, 0.03),
+    -12px -12px 40px rgba(255, 255, 255, 0.65),
+    inset 2px 2px 6px rgba(255, 255, 255, 0.95),
+    inset -2px -2px 6px rgba(4, 7, 7, 0.02);
+}
+
+/* Ambient orb glows */
+.comingSoonOrb {
+  position: absolute;
+  top: -80px;
+  left: -80px;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(7, 169, 150, 0.14) 0%, transparent 70%);
+  pointer-events: none;
+  animation: orbFloat 12s ease-in-out infinite alternate;
+}
+
+.comingSoonOrb2 {
+  position: absolute;
+  bottom: -60px;
+  right: -60px;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(27, 242, 219, 0.12) 0%, transparent 70%);
+  pointer-events: none;
+  animation: orbFloat 16s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes orbFloat {
+  from { transform: translate(0, 0) scale(1); }
+  to   { transform: translate(30px, 20px) scale(1.08); }
+}
+
+.comingSoonContent {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.comingSoonTitle {
+  font-family: 'Safira March', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.2;
+  background: linear-gradient(135deg, rgba(7, 169, 150, 0.95) 0%, rgba(3, 104, 92, 0.95) 50%, rgba(27, 242, 219, 0.95) 100%);
+  background-size: 300% 300%;
+  animation: gradShift 10s ease infinite alternate;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+}
+
+@keyframes gradShift {
+  0%   { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+.comingSoonDesc {
+  font-size: 1.1rem;
+  color: var(--secondary-text);
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0;
+}
+
+.comingSoonActions {
+  display: flex;
+  gap: 1.25rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.comingSoonFeatures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.featurePill {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--primary-dark-text);
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 50px;
+  padding: 0.3rem 0.9rem;
+  backdrop-filter: blur(8px);
+  box-shadow:
+    3px 3px 8px rgba(4, 7, 7, 0.02),
+    -3px -3px 8px rgba(255, 255, 255, 0.8);
+}
+
+/* ══════════════════════════════════════
+   RESPONSIVE — Tablet (≤ 900px)
+══════════════════════════════════════ */
+@media (max-width: 900px) {
+  .hero {
+    padding: 5rem 0 3.5rem;
+  }
+
+  .title {
+    font-size: 2.4rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  .comingSoonCard {
+    padding: 4rem 2.5rem;
+  }
+}
+
+/* ══════════════════════════════════════
+   RESPONSIVE — Mobile (≤ 600px)
+══════════════════════════════════════ */
+@media (max-width: 600px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .hero {
+    padding: 3rem 0 2.5rem;
+  }
+
+  .title {
+    font-size: 1.85rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.85rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .comingSoonCard {
+    padding: 3rem 1.5rem;
+    border-radius: 20px;
+  }
+
+  .comingSoonTitle {
+    font-size: 1.65rem;
+  }
+
+  .comingSoonActions {
+    flex-direction: column;
+    align-items: center;
+  }
+}

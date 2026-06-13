@@ -1,0 +1,727 @@
+.page {
+  padding-bottom: 8rem;
+  font-family: 'Google Sans', var(--font-montserrat), sans-serif;
+}
+
+.hero {
+  position: relative;
+  padding: 8rem 0 4rem;
+  background: linear-gradient(180deg, rgba(7, 169, 150, 0.05) 0%, rgba(231, 242, 241, 0) 100%);
+  text-align: center;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1350px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.heroContent {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.title {
+  font-family: 'Safira March', serif;
+  font-size: 3.25rem;
+  line-height: 1.25;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, rgba(7, 169, 150, 0.95) 0%, rgba(3, 104, 92, 0.95) 50%, rgba(27, 242, 219, 0.95) 100%);
+  background-size: 300% 300%;
+  animation: ctaGradientShift 14s ease infinite alternate;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+  padding-bottom: 0.1em;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: var(--secondary-text);
+  line-height: 1.65;
+  font-weight: 400;
+}
+
+/* Pricing Configurator Section */
+.pricingConfigurator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin: 3rem 0;
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.configuratorHeader {
+  width: 100%;
+}
+
+.scrollHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto 1.5rem;
+}
+
+.scrollHeader .configLabel {
+  margin-bottom: 0;
+}
+
+.scrollNav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.scrollNavBtn {
+  font-family: inherit;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  color: var(--primary-dark-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.01);
+}
+
+.scrollNavBtn:hover {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(7, 169, 150, 0.2);
+  transform: scale(1.05);
+}
+
+.configLabel {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--primary-dark-text);
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.specialtyScrollWrapper {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  overflow-x: auto;
+  padding: 0.5rem 0.25rem 1.5rem;
+  scrollbar-width: none; /* Hide scrollbar Firefox */
+  -ms-overflow-style: none; /* Hide scrollbar IE/Edge */
+}
+
+.specialtyScrollWrapper::-webkit-scrollbar {
+  display: none; /* Hide scrollbar Chrome/Safari */
+}
+
+.specialtyCard {
+  font-family: inherit;
+  flex: 0 0 auto; /* Prevent cards from shrinking inside scrolling flex wrapper */
+  min-width: 170px;
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.5rem;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.01);
+}
+
+.specialtyCard:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.75);
+  border-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+}
+
+.specialtyCardActive {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 
+    0 8px 25px rgba(0, 0, 0, 0.04),
+    inset 0 1px 1px rgba(255, 255, 255, 0.95);
+}
+
+.specialtyLabel {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--secondary-text);
+  transition: color 0.3s ease;
+}
+
+.specialtyCardActive .specialtyLabel {
+  color: var(--primary-dark-text);
+  font-weight: 600;
+}
+
+.comingSoonBadge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--primary-accent);
+  background: rgba(7, 169, 150, 0.1);
+  border: 1px solid rgba(7, 169, 150, 0.25);
+  border-radius: 50px;
+  padding: 0.2rem 0.6rem;
+  animation: comingSoonPulse 2.8s ease-in-out infinite;
+  white-space: nowrap;
+}
+
+.specialtyCardActive .comingSoonBadge {
+  color: var(--primary-dark-text);
+  background: rgba(7, 169, 150, 0.18);
+  border-color: rgba(7, 169, 150, 0.45);
+}
+
+@keyframes comingSoonPulse {
+  0%, 100% { opacity: 0.75; }
+  50% { opacity: 1; }
+}
+
+.billingToggleContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 1.5rem;
+  width: 100%;
+}
+
+.segmentedControl {
+  display: inline-flex;
+  background: rgba(4, 7, 7, 0.04);
+  padding: 0.3rem;
+  border-radius: 100px;
+  border: 1px solid rgba(4, 7, 7, 0.02);
+  max-width: 100%;
+}
+
+.segmentBtn {
+  font-family: inherit;
+  background: transparent;
+  border: none;
+  padding: 0.65rem 1.75rem;
+  border-radius: 100px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--secondary-text);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.segmentBtnActive {
+  background: #ffffff;
+  color: var(--primary-dark-text);
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.savingsBadge {
+  background: #1bf2db;
+  color: #023c35;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.2rem 0.5rem;
+  border-radius: 50px;
+  text-transform: uppercase;
+}
+
+/* Plans Grid */
+.plansGrid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+  align-items: stretch;
+}
+
+@media (min-width: 992px) {
+  .plansGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.cardWrapper {
+  display: flex;
+  height: 100%;
+}
+
+.planCard {
+  position: relative;
+  flex-grow: 1;
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 28px;
+  padding: 3rem 2.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  box-shadow: 
+    12px 12px 36px rgba(4, 7, 7, 0.03),
+    -12px -12px 36px rgba(255, 255, 255, 0.6),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.9),
+    inset -2px -2px 4px rgba(4, 7, 7, 0.02);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.planCardActive {
+  border-color: rgba(255, 255, 255, 0.9);
+  box-shadow: 
+    8px 8px 25px rgba(4, 7, 7, 0.02),
+    -8px -8px 25px rgba(255, 255, 255, 0.5),
+    inset 1px 1px 2px rgba(255, 255, 255, 0.95),
+    inset -1px -1px 2px rgba(4, 7, 7, 0.01);
+}
+
+.planCard:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.55);
+  border-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 
+    16px 16px 45px rgba(4, 7, 7, 0.06),
+    -16px -16px 45px rgba(255, 255, 255, 0.85),
+    inset 3px 3px 6px rgba(255, 255, 255, 0.95),
+    inset -3px -3px 6px rgba(4, 7, 7, 0.03);
+}
+
+.planCardRecommended {
+  background: rgba(7, 169, 150, 0.08);
+  border: 1px solid rgba(7, 169, 150, 0.7);
+  color: var(--secondary-text);
+  box-shadow: 
+    15px 15px 40px rgba(3, 104, 92, 0.12),
+    -15px -15px 40px rgba(255, 255, 255, 0.6),
+    inset 2px 2px 4px rgba(27, 242, 219, 0.3),
+    inset -2px -2px 4px rgba(0, 0, 0, 0.08);
+  transform: scale(1.02);
+  z-index: 2;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+.planCardRecommended .planTitle {
+  color: var(--primary-dark-text);
+}
+
+.planCardRecommended:hover {
+  transform: translateY(-10px) scale(1.035);
+  background: rgba(7, 169, 150, 0.15);
+  border-color: #1bf2db;
+  box-shadow: 
+    20px 20px 50px rgba(3, 104, 92, 0.2),
+    -20px -20px 50px rgba(255, 255, 255, 0.75),
+    inset 3px 3px 6px rgba(27, 242, 219, 0.45),
+    inset -3px -3px 6px rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 991px) {
+  .planCardRecommended, .planCardRecommended:hover {
+    transform: none;
+  }
+}
+
+.badgeRecommended {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1bf2db;
+  color: #023c35;
+  padding: 0.35rem 1rem;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: 0 4px 10px rgba(27, 242, 219, 0.2);
+}
+
+.cardHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.planTitle {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: inherit;
+}
+
+.planCard:not(.planCardRecommended) .planTitle {
+  color: var(--primary-dark-text);
+}
+
+.planTagline {
+  font-size: 0.95rem;
+  color: var(--secondary-text);
+  line-height: 1.45;
+}
+
+.priceContainer {
+  display: flex;
+  align-items: baseline;
+  margin-top: 0.5rem;
+}
+
+.currency {
+  font-size: 1.75rem;
+  font-weight: 600;
+  align-self: flex-start;
+  margin-top: 0.2rem;
+}
+
+.price {
+  font-size: 3.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.period {
+  font-size: 1rem;
+  opacity: 0.75;
+  margin-left: 0.25rem;
+}
+
+.psychologicalPricingSub {
+  font-size: 0.85rem;
+  color: var(--secondary-text);
+  line-height: 1.4;
+  margin-top: -0.75rem;
+}
+
+.divider {
+  border-bottom: 1px solid rgba(4, 7, 7, 0.08);
+  width: 100%;
+}
+
+.featuresList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  flex-grow: 1;
+}
+
+.featuresList li {
+  font-size: 0.95rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  line-height: 1.4;
+  opacity: 0.9;
+}
+
+.featuresList li strong {
+  font-weight: 700;
+}
+
+.dynamicFeature {
+  color: var(--primary-accent);
+  font-weight: 600;
+}
+
+.planCardRecommended .dynamicFeature {
+  color: #1bf2db !important;
+}
+
+.cardBtn {
+  font-family: inherit;
+  width: 100%;
+  padding: 1rem 1.5rem;
+  background: transparent;
+  border: 1px solid var(--primary-accent);
+  color: var(--primary-accent);
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  margin-top: 1rem;
+}
+
+.cardBtn:hover {
+  background: rgba(7, 169, 150, 0.05);
+  transform: translateY(-2px);
+}
+
+.cardBtnActive {
+  background: var(--primary-accent);
+  color: #ffffff;
+}
+
+.cardBtnRecommended {
+  background: #ffffff;
+  border: 1px solid #ffffff;
+  color: #023c35;
+}
+
+.cardBtnRecommended:hover {
+  background: #1bf2db;
+  border-color: #1bf2db;
+  color: #023c35;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(27, 242, 219, 0.25);
+}
+
+/* Demo Form Section */
+.formSection {
+  margin-top: 8rem;
+  text-align: center;
+}
+
+.formSectionTitle {
+  font-family: 'Safira March', serif;
+  font-size: 2.25rem;
+  color: var(--primary-dark-text);
+  margin-bottom: 0.75rem;
+}
+
+.formSectionSubtitle {
+  font-size: 1.15rem;
+  color: var(--secondary-text);
+  max-width: 750px;
+  margin: 0 auto 3rem;
+  line-height: 1.6;
+}
+
+.formWrapper {
+  max-width: 750px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  padding: 3.5rem;
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: var(--shadow-soft);
+  text-align: left;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 600px) {
+  .formRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--primary-dark-text);
+}
+
+.input,
+.select,
+.textarea {
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 0.9rem 1.25rem;
+  border-radius: 12px;
+  border: 1px solid rgba(4, 7, 7, 0.08);
+  outline: none;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  background-color: rgba(255, 255, 255, 0.6);
+  color: var(--primary-dark-text);
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  border-color: var(--primary-accent);
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 
+    0 0 0 4px rgba(7, 169, 150, 0.1),
+    0 8px 20px rgba(7, 169, 150, 0.05);
+}
+
+.textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.submitBtn {
+  font-family: inherit;
+  width: 100%;
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, rgba(7, 169, 150, 0.85) 0%, rgba(5, 133, 118, 0.95) 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 
+    0 8px 24px rgba(7, 169, 150, 0.3),
+    inset 0 2px 4px rgba(255, 255, 255, 0.3);
+  margin-top: 1rem;
+}
+
+.submitBtn:hover {
+  transform: translateY(-2px) scale(1.01);
+  background: linear-gradient(135deg, rgba(7, 169, 150, 0.95) 0%, rgba(5, 133, 118, 1) 100%);
+  box-shadow: 
+    0 12px 30px rgba(7, 169, 150, 0.45),
+    inset 0 2px 4px rgba(255, 255, 255, 0.4),
+    0 0 0 4px rgba(7, 169, 150, 0.15);
+}
+
+.successWrapper {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.successIcon {
+  width: 80px;
+  height: 80px;
+  background-color: rgba(7, 169, 150, 0.08);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  margin: 0 auto 2rem;
+  color: var(--primary-accent);
+}
+
+.successTitle {
+  font-size: 2.25rem;
+  color: var(--primary-dark-text);
+  margin-bottom: 1rem;
+}
+
+.successText {
+  color: var(--secondary-text);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+@keyframes ctaGradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ══════════════════════════════════════
+   RESPONSIVE — Tablet (≤ 900px)
+══════════════════════════════════════ */
+@media (max-width: 900px) {
+  .container {
+    padding: 0 1.5rem;
+  }
+
+  .hero {
+    padding: 5rem 0 3rem;
+  }
+
+  .title {
+    font-size: 2.4rem;
+  }
+
+  .plansGrid {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .specialtyCard {
+    min-width: 140px;
+    padding: 1rem 1.1rem;
+  }
+}
+
+/* ══════════════════════════════════════
+   RESPONSIVE — Mobile (≤ 600px)
+══════════════════════════════════════ */
+@media (max-width: 600px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .hero {
+    padding: 3rem 0 2rem;
+  }
+
+  .title {
+    font-size: 1.85rem;
+    line-height: 1.25;
+  }
+
+  .specialtyCard {
+    min-width: 120px;
+    padding: 0.85rem 0.9rem;
+  }
+
+  .specialtyLabel {
+    font-size: 0.85rem;
+  }
+
+  .planCard {
+    padding: 2rem 1.5rem;
+  }
+
+  .price {
+    font-size: 3rem;
+  }
+
+  .billingToggleContainer {
+    padding: 0 1rem;
+  }
+}

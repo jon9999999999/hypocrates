@@ -1,0 +1,399 @@
+.section {
+  padding: 6rem 3rem;
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  max-width: 1320px;
+  margin: 4rem auto;
+  box-shadow: 0 20px 40px rgba(4, 7, 7, 0.02);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* MINIMAL HEADER ROW */
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 3rem;
+}
+
+.headerLeft {
+  text-align: left;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.5rem 1.25rem;
+  background-color: rgba(7, 169, 150, 0.1);
+  color: var(--primary-accent);
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.title {
+  font-size: 2.85rem;
+  font-family: "Safira March", serif;
+  font-weight: 700;
+  color: var(--primary-dark-text);
+  line-height: 1.2;
+}
+
+/* NAV CONTROLS */
+.navControls {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.navArrow {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(4, 7, 7, 0.08);
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  color: var(--primary-dark-text);
+}
+
+.navArrow:hover:not(:disabled) {
+  background: var(--primary-accent);
+  color: #ffffff;
+  border-color: var(--primary-accent);
+  box-shadow: 0 4px 12px rgba(7, 169, 150, 0.35);
+}
+
+.navArrow:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* HORIZONTAL SWIPING GRID TRACK */
+.horizontalSwipeTrack {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 1rem 0 2rem;
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.horizontalSwipeTrack::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari and Opera */
+}
+
+/* STEP CARDS */
+.stepCard {
+  flex: 0 0 calc(33.333% - 1.33rem);
+  scroll-snap-align: start;
+  min-width: 320px;
+  min-height: 380px;
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.38);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: var(--radius);
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow:
+    0 10px 25px rgba(4, 7, 7, 0.01),
+    inset 0 1px 2px rgba(255, 255, 255, 0.6);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+
+@media (max-width: 992px) {
+  .stepCard {
+    flex: 0 0 calc(50% - 1rem);
+  }
+}
+
+@media (max-width: 600px) {
+  .stepCard {
+    flex: 0 0 100%;
+  }
+}
+
+.stepCardActive {
+  background: #ffffff;
+  border-color: rgba(4, 7, 7, 0.25);
+  box-shadow:
+    0 20px 45px rgba(4, 7, 7, 0.06),
+    inset 0 1px 3px rgba(255, 255, 255, 0.8),
+    0 0 0 1px rgba(4, 7, 7, 0.04);
+}
+
+/* LARGE STEP NUMBER BACKGROUND */
+.numberBackground {
+  position: absolute;
+  bottom: -1rem;
+  right: -0.5rem;
+  font-size: 9rem;
+  font-weight: 800;
+  color: var(--primary-dark-text);
+  opacity: 0.035;
+  line-height: 1;
+  pointer-events: none;
+  font-family: inherit;
+  user-select: none;
+}
+
+.stepBubble {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(4, 7, 7, 0.04);
+  color: var(--secondary-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.bubbleActive {
+  background: var(--primary-dark-text);
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(4, 7, 7, 0.20);
+}
+
+.cardTitle {
+  font-size: 1.35rem;
+  margin-bottom: 0.75rem;
+  color: var(--primary-dark-text);
+  font-weight: 600;
+}
+
+.cardDesc {
+  font-size: 0.95rem;
+  color: var(--secondary-text);
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+/* PROGRESS TRACKER */
+.progressTracker {
+  width: 240px;
+  height: 3px;
+  background: rgba(4, 7, 7, 0.06);
+  border-radius: 3px;
+  margin: 3rem auto 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.progressBarFill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: var(--primary-accent);
+  border-radius: 3px;
+  transition: width 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 0 8px rgba(7, 169, 150, 0.6);
+}
+
+/* MINIMAL WIDGETS */
+.minimalWidget {
+  margin-top: auto;
+  border-top: 1px dashed rgba(4, 7, 7, 0.06);
+  padding-top: 1.5rem;
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+}
+
+/* WIDGET 1: ULTRA MINIMAL BADGE */
+.ultraMinimalBadge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.75rem;
+  background: rgba(7, 169, 150, 0.08);
+  border: 1px solid rgba(7, 169, 150, 0.15);
+  border-radius: 50px;
+}
+
+.pulseDot {
+  width: 6px;
+  height: 6px;
+  background-color: var(--primary-accent);
+  border-radius: 50%;
+  box-shadow: 0 0 0 0 rgba(7, 169, 150, 0.4);
+  animation: pulse 1.6s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(7, 169, 150, 0.7);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 6px rgba(7, 169, 150, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(7, 169, 150, 0);
+  }
+}
+
+.badgeText {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--primary-accent);
+  letter-spacing: 0.02em;
+}
+
+/* WIDGET 2: MINIMAL ROUTING */
+.routingRow {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.75rem;
+}
+
+.routingLabel {
+  color: var(--secondary-text);
+  font-weight: 500;
+}
+
+.routingArrow {
+  color: var(--primary-accent);
+  opacity: 0.6;
+  font-weight: bold;
+}
+
+.routingLabelActive {
+  color: var(--primary-dark-text);
+  font-weight: 600;
+  background: rgba(4, 7, 7, 0.05);
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  border: 1px solid rgba(4, 7, 7, 0.05);
+}
+
+/* WIDGET 3: FILE CAPSULES */
+.fileCapsules {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.capsule {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--secondary-text);
+  background: rgba(4, 7, 7, 0.03);
+  border: 1px solid rgba(4, 7, 7, 0.06);
+  padding: 0.25rem 0.6rem;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.capsule:hover {
+  background: rgba(7, 169, 150, 0.06);
+  color: var(--primary-accent);
+  border-color: rgba(7, 169, 150, 0.15);
+}
+
+/* WIDGET 4: CLINICAL HISTORICAL GRAPH */
+.historyTimelineGraph {
+  position: relative;
+  width: 100%;
+  height: 20px;
+}
+
+.graphTimelineBase {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1.5px;
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.graphPoint {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.activePoint {
+  background: var(--primary-accent);
+  box-shadow: 0 0 6px var(--primary-accent);
+  width: 10px;
+  height: 10px;
+}
+
+/* WIDGET 5: AUDIO EQUALIZER */
+.audioWaveVisual {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 32px;
+}
+
+.waveBarMini {
+  width: 3px;
+  height: 100%;
+  background: var(--primary-accent);
+  border-radius: 2px;
+  animation: waveMiniPulse 1s infinite alternate ease-in-out;
+}
+
+@keyframes waveMiniPulse {
+  0% {
+    transform: scaleY(0.25);
+    opacity: 0.5;
+  }
+
+  100% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+/* WIDGET 6: LEDGER BARS */
+.minimalRevenueBars {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  height: 40px;
+}
+
+.revBar {
+  width: 10px;
+  background: rgba(7, 169, 150, 0.2);
+  border-radius: 2px 2px 0 0;
+}
+
+.activeRevBar {
+  background: var(--primary-accent);
+  box-shadow: 0 0 6px rgba(7, 169, 150, 0.3);
+}
